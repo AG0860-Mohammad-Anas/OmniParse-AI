@@ -8,3 +8,8 @@ complete the database.py and base.py also initiate the document.py in the docume
  Start with the we are using the alembic for the data migration tool use for specifically for the SQLAlchemy,
  allowing you to track, apply, and roll back schema changes in Python without losing data. 
 completed the config.py and start working on the Alembic
+
+28/11/2026
+create the docker.compose.yml and .env aslo download the docker desktop
+finally run the docker and run the commands for the builde the table and run the migration script.
+milestonee 1 completed.

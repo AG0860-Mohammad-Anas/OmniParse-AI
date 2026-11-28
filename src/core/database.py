@@ -5,13 +5,13 @@
 from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
-from src.core.config import setting # have to make this setting.py in config section
+from src.core.config import settings # have to make this setting.py in config section
 
 # 1. Create the SQLAlchemy engine
 # pool_pre_ping=True prevents errors from dropped/stale database connections.
 
 engine = create_engine(
-    setting.SQLALCHEMY_DATABASE_URI,
+    settings.SQLALCHEMY_DATABASE_URI,
     pool_pre_ping=True, # To handle sudden operational crashes if cloud env like Docker silently close the conn
     pool_size=10,
     max_overflow=20
