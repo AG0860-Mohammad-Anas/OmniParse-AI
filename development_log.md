@@ -35,3 +35,9 @@
 - Completed the router for the documents API.
 - Added the FastAPI router to `main.py`.
 - Completed the routing configuration in `src/main.py`.
+
+---
+30/11/2026
+
+Complete the celery.py
+the broker and backend is used for leveraging the redis, so the redis transfer the file to the FASTAPI and postgrey sql remain durable.
