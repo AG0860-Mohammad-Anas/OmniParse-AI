@@ -37,7 +37,11 @@
 - Completed the routing configuration in `src/main.py`.
 
 ---
-30/11/2026
+## 30/11/2026
 
-Complete the celery.py
-the broker and backend is used for leveraging the redis, so the redis transfer the file to the FASTAPI and postgrey sql remain durable.
+- Completed `celery.py` configuration.
+- Configured the **Redis broker and backend** to facilitate task queuing and result handling, allowing Redis to manage task communication with FastAPI while PostgreSQL remains the durable storage layer.
+- Started working on `src/tasks/document_tasks.py`:
+  - Implementing database session initialization and handling.
+  - Working on clean status updates and logging for task execution.
+- Made initial progress on `document_tasks.py`.
