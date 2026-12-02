@@ -1,7 +1,7 @@
-from logging
+import logging
 from uuid import uuid
 from sqlalchemy import select
-from src.core.celery_app import celery_app
+from src.core.celery import celery_app
 from src.core.database import SessionLocal
 from src.models.document import Document, DocumentStatus
 
